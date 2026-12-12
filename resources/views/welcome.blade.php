@@ -4,117 +4,127 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>BelajarPas — Temukan Cara Belajar Paling Pas dalam 5 Menit</title>
-    <meta name="description" content="Bingung mulai belajar dari mana? BelajarPas membantu kamu menemukan metode dan alur belajar paling pas dalam 5 menit.">
+    <meta name="description" content="Bingung mulai belajar dari mana? BelajarPas membantu kamu menemukan metode dan alur belajar paling pas dalam 5 Menit.">
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,400&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
     <script>
         tailwind.config = {
             theme: {
                 extend: {
                     fontFamily: {
-                        serif: ['"Fraunces"', 'Georgia', 'serif'],
-                        sans: ['"Inter"', 'system-ui', 'sans-serif'],
-                        mono: ['"JetBrains Mono"', 'monospace'],
+                        display: ['"Outfit"', 'sans-serif'],
+                        sans: ['"DM Sans"', 'sans-serif'],
                     },
                     colors: {
-                        paper: '#FAF8F5',
-                        sand: '#F2EFE9',
-                        ink: '#141413',
-                        muted: '#5C5A55',
-                        line: '#E4E0D5',
-                        forest: '#1E4D3B',
-                        terracotta: '#C85A32',
+                        canvas: '#F7F8FA',
+                        ink: '#111827',
+                        muted: '#4B5563',
+                        cobalt: {
+                            50: '#EFF6FF',
+                            100: '#DBEAFE',
+                            500: '#3B82F6',
+                            600: '#2563EB',
+                            700: '#1D4ED8',
+                        },
+                        amber: {
+                            50: '#FFFBEB',
+                            400: '#FBBF24',
+                            500: '#F59E0B',
+                        },
+                        emerald: {
+                            50: '#ECFDF5',
+                            500: '#10B981',
+                            600: '#059669',
+                        }
                     }
                 }
             }
         }
     </script>
-    <style>
-        .ruled-bg {
-            background-image: linear-gradient(to bottom, transparent 31px, #EAE6DC 32px);
-            background-size: 100% 32px;
-        }
-    </style>
 </head>
-<body class="bg-paper text-ink font-sans antialiased selection:bg-terracotta selection:text-white">
+<body class="bg-canvas text-ink font-sans antialiased selection:bg-cobalt-600 selection:text-white">
 
     <!-- Navbar -->
-    <header class="sticky top-0 z-50 bg-paper/90 backdrop-blur-md border-b border-line">
-        <div class="max-w-6xl mx-auto px-5 sm:px-8 h-16 flex items-center justify-between">
-            <a href="#" class="font-serif text-xl font-semibold tracking-tight text-ink flex items-center gap-1.5">
-                BelajarPas<span class="w-1.5 h-1.5 rounded-full bg-terracotta inline-block mb-2"></span>
+    <header class="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-gray-200">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+            <a href="#" class="flex items-center gap-2.5">
+                <div class="w-9 h-9 rounded-xl bg-cobalt-600 text-white font-display font-bold text-lg flex items-center justify-center border-b-4 border-cobalt-700">
+                    B
+                </div>
+                <span class="font-display font-bold text-xl tracking-tight text-ink">Belajar<span class="text-cobalt-600">Pas</span></span>
             </a>
 
-            <nav class="hidden md:flex items-center gap-8 text-sm text-muted">
-                <a href="#masalah" class="hover:text-ink transition-colors">Masalah</a>
-                <a href="#manfaat" class="hover:text-ink transition-colors">Manfaat</a>
-                <a href="#cara-kerja" class="hover:text-ink transition-colors">Cara Kerja</a>
+            <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-muted">
+                <a href="#masalah" class="hover:text-cobalt-600 transition-colors">Masalah</a>
+                <a href="#manfaat" class="hover:text-cobalt-600 transition-colors">Manfaat</a>
+                <a href="#cara-kerja" class="hover:text-cobalt-600 transition-colors">Cara Kerja</a>
             </nav>
 
-            <a href="#mulai" class="inline-flex items-center gap-2 px-4 py-2 text-sm font-medium text-paper bg-ink hover:bg-forest rounded-full transition-colors">
+            <a href="#mulai" class="inline-flex items-center gap-2 px-5 py-2.5 text-sm font-bold text-white bg-cobalt-600 hover:bg-cobalt-700 rounded-xl border-b-4 border-cobalt-700 active:border-b-0 active:translate-y-1 transition-all">
                 Mulai Kuis
-                <span aria-hidden="true">&rarr;</span>
             </a>
         </div>
     </header>
 
     <!-- Hero -->
-    <section class="pt-16 pb-20 lg:pt-24 lg:pb-28 border-b border-line">
-        <div class="max-w-6xl mx-auto px-5 sm:px-8">
-            <div class="grid lg:grid-cols-12 gap-12 lg:gap-16 items-start">
-                <div class="lg:col-span-7">
-                    <div class="inline-flex items-center gap-2.5 font-mono text-xs uppercase tracking-widest text-forest mb-6">
-                        <span class="w-2 h-2 bg-terracotta rounded-full"></span>
-                        Diagnostik Belajar Personal &bull; 5 Menit
-                    </div>
+    <section class="pt-14 pb-20 lg:pt-20 lg:pb-28 bg-white border-b border-gray-200">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-12 gap-12 items-center">
+                <div class="lg:col-span-6 text-center lg:text-left">
+                    {{-- <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-amber-50 border border-amber-400/40 text-amber-500 text-xs font-bold uppercase tracking-wider mb-6">
+                        <span>&#9889;</span> Kuis Gaya Belajar &bull; 5 Menit
+                    </div> --}}
 
-                    <h1 class="font-serif text-4xl sm:text-5xl lg:text-[3.5rem] font-normal text-ink leading-[1.1] tracking-tight mb-6">
-                        Bingung Mulai Belajar dari Mana? <em class="italic text-forest">Temukan Cara Belajar Paling Pas</em> dalam 5 Menit.
+                    <h1 class="font-display text-3xl sm:text-4xl lg:text-5xl font-extrabold text-ink leading-[1.15] tracking-tight mb-6">
+                        Bingung Mulai Belajar dari Mana? Temukan Cara Belajar Paling Pas dalam <span class="text-cobalt-600">5 Menit.</span>
                     </h1>
 
-                    <p class="text-lg text-muted leading-relaxed max-w-xl mb-10">
-                        Berhenti meniru metode orang lain yang membuatmu cepat bosan. BelajarPas menyusun alur dan strategi belajar yang sesuai dengan ritme serta targetmu.
+                    <p class="text-lg text-muted leading-relaxed mb-8 max-w-xl mx-auto lg:mx-0">
+                        Jawab beberapa pertanyaan singkat, dan dapatkan rekomendasi metode serta alur belajar yang paling cocok dengan kebiasaan dan targetmu.
                     </p>
 
-                    <div class="flex flex-wrap items-center gap-4">
-                        <a href="#mulai" class="inline-flex items-center gap-3 px-7 py-3.5 text-sm font-medium text-paper bg-terracotta hover:bg-ink rounded-full transition-colors">
-                            Mulai Kuis Singkat
-                            <span aria-hidden="true">&rarr;</span>
+                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
+                        <a href="#mulai" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-4 text-base font-bold text-white bg-cobalt-600 hover:bg-cobalt-700 rounded-2xl border-b-4 border-cobalt-700 active:border-b-0 active:translate-y-1 transition-all">
+                            Mulai Kuis Sekarang
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M13 7l5 5m0 0l-5 5m5-5H6"/></svg>
                         </a>
-                        <a href="#cara-kerja" class="inline-flex items-center px-6 py-3.5 text-sm font-medium text-ink border border-line hover:border-ink rounded-full transition-colors">
-                            Pelajari Cara Kerja
+                        <a href="#cara-kerja" class="w-full sm:w-auto inline-flex items-center justify-center px-7 py-4 text-base font-bold text-ink bg-canvas hover:bg-gray-100 border-2 border-gray-200 rounded-2xl transition-colors">
+                            Lihat Cara Kerja
                         </a>
                     </div>
                 </div>
 
-                <!-- Tactile Index Card Preview -->
-                <div class="lg:col-span-5">
-                    <div class="bg-white border border-line rounded-2xl shadow-[0_12px_40px_-15px_rgba(20,20,19,0.08)] overflow-hidden">
-                        <div class="px-6 py-4 bg-sand/70 border-b border-line flex items-center justify-between">
-                            <span class="font-mono text-xs text-muted uppercase tracking-wider">Kartu Rencana #01</span>
-                            <span class="font-mono text-xs text-forest bg-forest/10 px-2.5 py-0.5 rounded-full">Siap Dipakai</span>
+                <!-- Interactive Quiz Card Preview -->
+                <div class="lg:col-span-6">
+                    <div class="bg-canvas border-2 border-gray-200 rounded-3xl p-6 sm:p-8 shadow-sm">
+                        <!-- Quiz Progress Bar -->
+                        <div class="flex items-center justify-between text-xs font-bold text-muted mb-2">
+                            <span>PERTANYAAN 1 DARI 5</span>
+                            <span class="text-cobalt-600">20%</span>
                         </div>
-                        <div class="p-6 ruled-bg">
-                            <p class="font-mono text-[11px] uppercase tracking-wider text-muted mb-1">Profil Belajar</p>
-                            <p class="font-serif text-xl text-ink mb-6">Fokus Terarah &bull; 25 Menit/Hari</p>
+                        <div class="w-full h-2.5 bg-gray-200 rounded-full overflow-hidden mb-6">
+                            <div class="w-1/5 h-full bg-cobalt-600 rounded-full"></div>
+                        </div>
 
-                            <p class="font-mono text-[11px] uppercase tracking-wider text-muted mb-3">Urutan Materi Prioritas</p>
-                            <ol class="space-y-3 text-sm text-ink">
-                                <li class="flex items-baseline gap-3">
-                                    <span class="font-mono text-xs text-terracotta">01.</span>
-                                    <span>Pahami konsep inti tanpa menghafal semua detail</span>
-                                </li>
-                                <li class="flex items-baseline gap-3">
-                                    <span class="font-mono text-xs text-terracotta">02.</span>
-                                    <span>Praktik langsung dengan 1 studi kasus kecil</span>
-                                </li>
-                                <li class="flex items-baseline gap-3">
-                                    <span class="font-mono text-xs text-terracotta">03.</span>
-                                    <span>Evaluasi target mingguan yang terukur</span>
-                                </li>
-                            </ol>
+                        <h3 class="font-display text-xl font-bold text-ink mb-5">
+                            Saat mulai mempelajari topik baru, mana yang paling sering kamu rasakan?
+                        </h3>
+
+                        <div class="space-y-3">
+                            <div class="flex items-center gap-3.5 p-4 bg-white border-2 border-cobalt-600 rounded-2xl shadow-sm">
+                                <span class="w-8 h-8 rounded-lg bg-cobalt-600 text-white font-display font-bold text-sm flex items-center justify-center shrink-0">A</span>
+                                <span class="text-sm font-medium text-ink">Materi terlalu menumpuk, bingung mulai dari mana</span>
+                            </div>
+                            <div class="flex items-center gap-3.5 p-4 bg-white border-2 border-gray-200 rounded-2xl hover:border-gray-300 transition-colors">
+                                <span class="w-8 h-8 rounded-lg bg-gray-100 text-muted font-display font-bold text-sm flex items-center justify-center shrink-0">B</span>
+                                <span class="text-sm font-medium text-muted">Cepat bosan karena metode belajar kurang cocok</span>
+                            </div>
+                            <div class="flex items-center gap-3.5 p-4 bg-white border-2 border-gray-200 rounded-2xl hover:border-gray-300 transition-colors">
+                                <span class="w-8 h-8 rounded-lg bg-gray-100 text-muted font-display font-bold text-sm flex items-center justify-center shrink-0">C</span>
+                                <span class="text-sm font-medium text-muted">Sering berhenti di tengah jalan karena tanpa arah</span>
+                            </div>
                         </div>
                     </div>
                 </div>
@@ -123,117 +133,95 @@
     </section>
 
     <!-- Masalah yang Diselesaikan -->
-    <section id="masalah" class="py-20 lg:py-24 border-b border-line">
-        <div class="max-w-6xl mx-auto px-5 sm:px-8">
-            <div class="grid lg:grid-cols-12 gap-10 mb-14">
-                <div class="lg:col-span-5">
-                    <p class="font-mono text-xs uppercase tracking-widest text-terracotta mb-3">Masalah yang Diselesaikan</p>
-                    <h2 class="font-serif text-3xl sm:text-4xl text-ink leading-tight">
-                        Kenapa sering berhenti di tengah jalan?
-                    </h2>
-                </div>
-                <div class="lg:col-span-7 flex items-end">
-                    <p class="text-muted text-base sm:text-lg max-w-xl">
-                        Sebagian besar hambatan belajar bukan soal kemampuan, melainkan tidak adanya peta jalan yang sesuai dengan kondisi diri sendiri.
-                    </p>
-                </div>
+    <section id="masalah" class="py-20">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-14">
+                <span class="text-xs font-bold text-cobalt-600 uppercase tracking-widest">Masalah yang Diselesaikan</span>
+                <h2 class="mt-2 font-display text-3xl sm:text-4xl font-extrabold text-ink">Kenapa Belajar Sering Gagal Konsisten?</h2>
             </div>
 
-            <div class="divide-y divide-line border-t border-b border-line">
-                <!-- 1 -->
-                <div class="py-8 grid md:grid-cols-12 gap-4 items-baseline">
-                    <div class="md:col-span-2 font-mono text-sm text-terracotta">01 / MASALAH</div>
-                    <h3 class="md:col-span-4 font-serif text-2xl text-ink">Materi Terlalu Menumpuk</h3>
-                    <p class="md:col-span-6 text-muted leading-relaxed">Bingung memilih materi mana yang harus dipelajari lebih dulu.</p>
+            <div class="grid md:grid-cols-3 gap-6">
+                <div class="bg-white p-7 rounded-2xl border-2 border-gray-200">
+                    <div class="w-10 h-10 rounded-xl bg-amber-50 text-amber-500 font-display font-extrabold text-lg flex items-center justify-center mb-5">1</div>
+                    <h3 class="font-display text-xl font-bold text-ink mb-2">Materi Terlalu Menumpuk</h3>
+                    <p class="text-muted text-sm leading-relaxed">Bingung memilih materi mana yang harus dipelajari lebih dulu.</p>
                 </div>
-                <!-- 2 -->
-                <div class="py-8 grid md:grid-cols-12 gap-4 items-baseline">
-                    <div class="md:col-span-2 font-mono text-sm text-terracotta">02 / MASALAH</div>
-                    <h3 class="md:col-span-4 font-serif text-2xl text-ink">Metode Kurang Cocok</h3>
-                    <p class="md:col-span-6 text-muted leading-relaxed">Ikut cara belajar orang lain, tapi malah cepat bosan atau sulit paham.</p>
+
+                <div class="bg-white p-7 rounded-2xl border-2 border-gray-200">
+                    <div class="w-10 h-10 rounded-xl bg-amber-50 text-amber-500 font-display font-extrabold text-lg flex items-center justify-center mb-5">2</div>
+                    <h3 class="font-display text-xl font-bold text-ink mb-2">Metode Kurang Cocok</h3>
+                    <p class="text-muted text-sm leading-relaxed">Ikut cara belajar orang lain, tapi malah cepat bosan atau sulit paham.</p>
                 </div>
-                <!-- 3 -->
-                <div class="py-8 grid md:grid-cols-12 gap-4 items-baseline">
-                    <div class="md:col-span-2 font-mono text-sm text-terracotta">03 / MASALAH</div>
-                    <h3 class="md:col-span-4 font-serif text-2xl text-ink">Belajar Tanpa Arah</h3>
-                    <p class="md:col-span-6 text-muted leading-relaxed">Tidak punya jadwal atau target terukur sehingga sering berhenti di tengah jalan.</p>
+
+                <div class="bg-white p-7 rounded-2xl border-2 border-gray-200">
+                    <div class="w-10 h-10 rounded-xl bg-amber-50 text-amber-500 font-display font-extrabold text-lg flex items-center justify-center mb-5">3</div>
+                    <h3 class="font-display text-xl font-bold text-ink mb-2">Belajar Tanpa Arah</h3>
+                    <p class="text-muted text-sm leading-relaxed">Tidak punya jadwal atau target terukur sehingga sering berhenti di tengah jalan.</p>
                 </div>
             </div>
         </div>
     </section>
 
     <!-- Manfaat -->
-    <section id="manfaat" class="py-20 lg:py-24 bg-sand/60 border-b border-line">
-        <div class="max-w-6xl mx-auto px-5 sm:px-8">
-            <div class="max-w-2xl mb-14">
-                <p class="font-mono text-xs uppercase tracking-widest text-forest mb-3">Manfaat</p>
-                <h2 class="font-serif text-3xl sm:text-4xl text-ink leading-tight">
-                    Dirancang agar kamu langsung bergerak, bukan sekadar merencanakan.
-                </h2>
+    <section id="manfaat" class="py-20 bg-white border-y border-gray-200">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-14">
+                <span class="text-xs font-bold text-emerald-600 uppercase tracking-widest">Manfaat BelajarPas</span>
+                <h2 class="mt-2 font-display text-3xl sm:text-4xl font-extrabold text-ink">Apa yang Kamu Dapatkan?</h2>
             </div>
 
-            <div class="grid md:grid-cols-12 gap-6">
-                <!-- Manfaat 1 (Highlight) -->
-                <div class="md:col-span-6 bg-forest text-paper p-8 sm:p-10 rounded-2xl flex flex-col justify-between">
-                    <span class="font-mono text-xs uppercase tracking-widest text-paper/70 mb-8 block">01 &mdash; Personal</span>
-                    <div>
-                        <h3 class="font-serif text-2xl sm:text-3xl mb-3">Rekomendasi Personal</h3>
-                        <p class="text-paper/85 leading-relaxed">Materi dan metode belajar disesuaikan langsung dengan profil dan tujuanmu.</p>
+            <div class="grid md:grid-cols-3 gap-6">
+                <div class="p-7 rounded-2xl bg-canvas border-2 border-gray-200">
+                    <div class="w-10 h-10 rounded-xl bg-emerald-50 text-emerald-600 flex items-center justify-center mb-5">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/></svg>
                     </div>
+                    <h3 class="font-display text-xl font-bold text-ink mb-2">1. Rekomendasi Personal</h3>
+                    <p class="text-muted text-sm leading-relaxed">Materi dan metode belajar disesuaikan langsung dengan profil dan tujuanmu.</p>
                 </div>
 
-                <!-- Manfaat 2 & 3 -->
-                <div class="md:col-span-6 grid gap-6">
-                    <div class="bg-white border border-line p-8 rounded-2xl">
-                        <span class="font-mono text-xs uppercase tracking-widest text-terracotta mb-4 block">02 &mdash; Efisien</span>
-                        <h3 class="font-serif text-2xl text-ink mb-2">Hemat Waktu</h3>
-                        <p class="text-muted leading-relaxed">Fokus hanya pada materi yang paling berdampak, bukan sekadar menghafal semuanya.</p>
+                <div class="p-7 rounded-2xl bg-canvas border-2 border-gray-200">
+                    <div class="w-10 h-10 rounded-xl bg-emerald-50 text-emerald-600 flex items-center justify-center mb-5">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/></svg>
                     </div>
-                    <div class="bg-white border border-line p-8 rounded-2xl">
-                        <span class="font-mono text-xs uppercase tracking-widest text-terracotta mb-4 block">03 &mdash; Aplikatif</span>
-                        <h3 class="font-serif text-2xl text-ink mb-2">Terstruktur &amp; Praktis</h3>
-                        <p class="text-muted leading-relaxed">Langsung dapat panduan langkah demi langkah yang siap dipraktikkan hari ini juga.</p>
+                    <h3 class="font-display text-xl font-bold text-ink mb-2">2. Hemat Waktu</h3>
+                    <p class="text-muted text-sm leading-relaxed">Fokus hanya pada materi yang paling berdampak, bukan sekadar menghafal semuanya.</p>
+                </div>
+
+                <div class="p-7 rounded-2xl bg-canvas border-2 border-gray-200">
+                    <div class="w-10 h-10 rounded-xl bg-emerald-50 text-emerald-600 flex items-center justify-center mb-5">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/></svg>
                     </div>
+                    <h3 class="font-display text-xl font-bold text-ink mb-2">3. Terstruktur &amp; Praktis</h3>
+                    <p class="text-muted text-sm leading-relaxed">Langsung dapat panduan langkah demi langkah yang siap dipraktikkan hari ini juga.</p>
                 </div>
             </div>
         </div>
     </section>
 
     <!-- Cara Kerja -->
-    <section id="cara-kerja" class="py-20 lg:py-24 border-b border-line">
-        <div class="max-w-6xl mx-auto px-5 sm:px-8">
-            <div class="max-w-2xl mb-14">
-                <p class="font-mono text-xs uppercase tracking-widest text-terracotta mb-3">Cara Kerja</p>
-                <h2 class="font-serif text-3xl sm:text-4xl text-ink leading-tight">
-                    Tiga langkah dari bingung menjadi terarah.
-                </h2>
+    <section id="cara-kerja" class="py-20">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-14">
+                <span class="text-xs font-bold text-cobalt-600 uppercase tracking-widest">Cara Kerja</span>
+                <h2 class="mt-2 font-display text-3xl sm:text-4xl font-extrabold text-ink">3 Langkah Mudah Memulai</h2>
             </div>
 
-            <div class="grid md:grid-cols-3 gap-8">
-                <div class="border-t-2 border-ink pt-6">
-                    <div class="flex items-center justify-between font-mono text-xs text-muted mb-4">
-                        <span>LANGKAH 01</span>
-                        <span>&lt; 2 MENIT</span>
-                    </div>
-                    <h3 class="font-serif text-xl text-ink mb-3">Jawab Kuis Singkat</h3>
+            <div class="grid md:grid-cols-3 gap-6">
+                <div class="bg-white p-7 rounded-2xl border-2 border-gray-200">
+                    <span class="inline-block px-3 py-1 rounded-lg bg-cobalt-50 text-cobalt-600 font-display font-bold text-xs mb-4">LANGKAH 1</span>
+                    <h3 class="font-display text-xl font-bold text-ink mb-2">Jawab Kuis Singkat</h3>
                     <p class="text-muted text-sm leading-relaxed">Isi beberapa pertanyaan ringan seputar kebiasaan dan target belajarmu (kurang dari 2 menit).</p>
                 </div>
 
-                <div class="border-t-2 border-ink pt-6">
-                    <div class="flex items-center justify-between font-mono text-xs text-muted mb-4">
-                        <span>LANGKAH 02</span>
-                        <span>OTOMATIS</span>
-                    </div>
-                    <h3 class="font-serif text-xl text-ink mb-3">Sistem Menganalisis</h3>
+                <div class="bg-white p-7 rounded-2xl border-2 border-gray-200">
+                    <span class="inline-block px-3 py-1 rounded-lg bg-cobalt-50 text-cobalt-600 font-display font-bold text-xs mb-4">LANGKAH 2</span>
+                    <h3 class="font-display text-xl font-bold text-ink mb-2">Sistem Menganalisis</h3>
                     <p class="text-muted text-sm leading-relaxed">BelajarPas mencocokkan jawabanmu dengan metode dan alur belajar yang paling efektif.</p>
                 </div>
 
-                <div class="border-t-2 border-terracotta pt-6">
-                    <div class="flex items-center justify-between font-mono text-xs text-terracotta mb-4">
-                        <span>LANGKAH 03</span>
-                        <span>HASIL INSTAN</span>
-                    </div>
-                    <h3 class="font-serif text-xl text-ink mb-3">Terima Rencana Belajarmu</h3>
+                <div class="bg-white p-7 rounded-2xl border-2 border-cobalt-600">
+                    <span class="inline-block px-3 py-1 rounded-lg bg-cobalt-600 text-white font-display font-bold text-xs mb-4">LANGKAH 3</span>
+                    <h3 class="font-display text-xl font-bold text-ink mb-2">Terima Rencana Belajarmu</h3>
                     <p class="text-muted text-sm leading-relaxed">Dapatkan hasil analisis beserta rekomendasi materi yang siap kamu ikuti.</p>
                 </div>
             </div>
@@ -241,27 +229,24 @@
     </section>
 
     <!-- CTA -->
-    <section id="mulai" class="py-20 lg:py-24">
-        <div class="max-w-4xl mx-auto px-5 sm:px-8 text-center">
-            <p class="font-mono text-xs uppercase tracking-widest text-forest mb-4">Mulai Sekarang</p>
-            <h2 class="font-serif text-3xl sm:text-5xl text-ink leading-tight mb-6">
-                Siap menemukan cara belajar yang benar-benar pas untukmu?
-            </h2>
-            <p class="text-muted text-lg max-w-xl mx-auto mb-10">
-                Hanya butuh 5 menit untuk mendapatkan panduan belajar yang terstruktur dan siap dipraktikkan hari ini.
+    <section id="mulai" class="py-16 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-4xl mx-auto bg-cobalt-600 rounded-3xl p-8 sm:p-14 text-center text-white border-b-8 border-cobalt-700">
+            <h2 class="font-display text-3xl sm:text-4xl font-extrabold mb-4">Siap Menemukan Cara Belajar Paling Pas?</h2>
+            <p class="text-cobalt-100 text-lg max-w-xl mx-auto mb-8">
+                Ikuti kuis singkat kurang dari 2 menit dan dapatkan rencana belajarmu sekarang juga.
             </p>
-            <button type="button" onclick="alert('Kuis BelajarPas siap dihubungkan ke halaman kuis Anda!')" class="inline-flex items-center gap-3 px-8 py-4 text-sm font-medium text-paper bg-ink hover:bg-terracotta rounded-full transition-colors cursor-pointer">
-                Mulai Kuis BelajarPas
-                <span aria-hidden="true">&rarr;</span>
+            <button type="button" onclick="alert('Kuis BelajarPas siap dimulai!')" class="inline-flex items-center gap-2 px-8 py-4 text-base font-bold text-cobalt-700 bg-white hover:bg-cobalt-50 rounded-2xl border-b-4 border-gray-200 active:border-b-0 active:translate-y-1 transition-all cursor-pointer">
+                Mulai Kuis Sekarang
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M13 7l5 5m0 0l-5 5m5-5H6"/></svg>
             </button>
         </div>
     </section>
 
     <!-- Footer -->
-    <footer class="border-t border-line py-8">
-        <div class="max-w-6xl mx-auto px-5 sm:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-muted font-mono">
-            <span>BelajarPas &copy; {{ date('Y') }}</span>
-            <span>Belajar lebih terarah, dalam 5 menit.</span>
+    <footer class="border-t border-gray-200 bg-white py-8">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-muted">
+            <span class="font-display font-bold text-ink">BelajarPas</span>
+            <span>&copy; {{ date('Y') }} BelajarPas. Semua hak dilindungi.</span>
         </div>
     </footer>
 
