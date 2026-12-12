@@ -62,7 +62,7 @@
                 <a href="#cara-kerja" class="hover:text-cobalt-600 transition-colors">Cara Kerja</a>
             </nav>
 
-            <a href="#mulai" class="inline-flex items-center gap-2 px-5 py-2.5 text-sm font-bold text-white bg-cobalt-600 hover:bg-cobalt-700 rounded-xl border-b-4 border-cobalt-700 active:border-b-0 active:translate-y-1 transition-all">
+            <a href="{{ route('quiz.index') }}" class="inline-flex items-center gap-2 px-5 py-2.5 text-sm font-bold text-white bg-cobalt-600 hover:bg-cobalt-700 rounded-xl border-b-4 border-cobalt-700 active:border-b-0 active:translate-y-1 transition-all">
                 Mulai Kuis
             </a>
         </div>
@@ -86,7 +86,7 @@
                     </p>
 
                     <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
-                        <a href="#mulai" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-4 text-base font-bold text-white bg-cobalt-600 hover:bg-cobalt-700 rounded-2xl border-b-4 border-cobalt-700 active:border-b-0 active:translate-y-1 transition-all">
+                        <a href="{{ route('quiz.index') }}" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-4 text-base font-bold text-white bg-cobalt-600 hover:bg-cobalt-700 rounded-2xl border-b-4 border-cobalt-700 active:border-b-0 active:translate-y-1 transition-all">
                             Mulai Kuis Sekarang
                             <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M13 7l5 5m0 0l-5 5m5-5H6"/></svg>
                         </a>
@@ -235,10 +235,10 @@
             <p class="text-cobalt-100 text-lg max-w-xl mx-auto mb-8">
                 Ikuti kuis singkat kurang dari 2 menit dan dapatkan rencana belajarmu sekarang juga.
             </p>
-            <button type="button" onclick="alert('Kuis BelajarPas siap dimulai!')" class="inline-flex items-center gap-2 px-8 py-4 text-base font-bold text-cobalt-700 bg-white hover:bg-cobalt-50 rounded-2xl border-b-4 border-gray-200 active:border-b-0 active:translate-y-1 transition-all cursor-pointer">
+            <a href="{{ route('quiz.index') }}" class="inline-flex items-center gap-2 px-8 py-4 text-base font-bold text-cobalt-700 bg-white hover:bg-cobalt-50 rounded-2xl border-b-4 border-gray-200 active:border-b-0 active:translate-y-1 transition-all cursor-pointer">
                 Mulai Kuis Sekarang
                 <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M13 7l5 5m0 0l-5 5m5-5H6"/></svg>
-            </button>
+            </a>
         </div>
     </section>
 
